@@ -1,16 +1,39 @@
-## Hi there 👋
+# 👋 Hello, I'm Flávio
 
-<!--
-**FL4V10ARC/FL4V10ARC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Backend Developer | Java | Spring Boot
 
-Here are some ideas to get you started:
+I am a developer focused on backend development using Java and modern frameworks such as Spring Boot.
+Currently improving my skills in building REST APIs, database design and scalable systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Technologies
+
+* Java
+* Spring Boot
+* JPA / Hibernate
+* SQL
+* Maven
+* Git & GitHub
+
+## 📚 Currently Learning
+
+* Microservices
+* AWS
+* System Design
+
+## 📂 Featured Projects
+
+🛒 ShopBy
+REST API built with Spring Boot to manage users, products and orders.
+
+🔗 https://github.com/FL4V10ARC/Service_W
+
+## 📫 Contact
+
+LinkedIn  
+https://linkedin.com/in/flavio-c
+
+Email  
+flavioarcvalho.dev@gmail.com
+
+LinkedIn
+Email
