@@ -51,6 +51,12 @@
 
 </div>
 
+## 🌱 Agora estou
+
+- 📡 Melhorando as medições do **Mobile Net Tester**
+- 📦 Terminando a comunicação por eventos do **Event-Driven Order System**
+- ☁️ Estudando **AWS**
+
 ## 🚀 Projetos
 
 <table>
